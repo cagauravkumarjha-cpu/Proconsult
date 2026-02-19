@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ProConsult - Professional Discovery Platform",
+  "description": "A comprehensive platform to find and consult certified professionals including Doctors, CAs, Advocates, CFAs, and more across India. Features AI-powered matching and batch data management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
